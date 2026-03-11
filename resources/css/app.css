@@ -1,0 +1,167 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn-blue {
+    @apply bg-blue-500 text-white;
+}
+
+.btn-blue:hover {
+    @apply bg-blue-700;
+}
+
+.main-container{
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12;
+}
+
+.main-container-4xl {
+    @apply max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12;
+}
+
+.alert-error{
+    @apply py-4 bg-red-500 text-white;
+}
+
+.alert-error .ant-alert-close-icon .anticon-close{
+    @apply text-white hover:text-white;
+}
+
+.bg-dots-darker {
+    /*background-image: url('/img/bg.jpg');*/
+    /*background-size: 100%;*/
+    background-image: url("data:image/svg+xml,%3Csvg width='30' height='30' viewBox='0 0 30 30' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1.22676 0C1.91374 0 2.45351 0.539773 2.45351 1.22676C2.45351 1.91374 1.91374 2.45351 1.22676 2.45351C0.539773 2.45351 0 1.91374 0 1.22676C0 0.539773 0.539773 0 1.22676 0Z' fill='rgba(0,0,0,0.07)'/%3E%3C/svg%3E");
+}
+
+.ant-modal-content {
+    @apply !p-4;
+}
+
+/************************ MODAL ***************************/
+.custom-modal {
+    @apply rounded-lg overflow-hidden;
+}
+
+.custom-modal .ant-modal-content {
+    @apply !bg-white !border-none rounded-lg !p-0;
+}
+.custom-modal .ant-modal-header {
+    @apply !p-4 !bg-primary;
+}
+
+.custom-modal .ant-modal-body {
+    @apply !text-gray-700;
+}
+
+.custom-modal .ant-modal-title {
+    @apply !text-white font-medium !text-xl capitalize;
+}
+.custom-modal .ant-modal-close {
+    color: #fff !important;
+}
+.custom-modal .ant-modal-close:hover {
+    color: #ffbb09 !important; /* tertiaire color */
+}
+.custom-modal .ant-modal-close-x {
+    color: #fff !important;
+}
+
+/* Footer par défaut personnalisé */
+
+.custom-modal .ant-modal-footer {
+    @apply !flex justify-end gap-2 w-full !px-6 !py-3 !border-t !border-gray-200 !bg-gray-50;
+}
+
+.custom-modal .ant-modal-footer .ant-btn {
+    @apply !h-10 !px-6;
+}
+
+.custom-modal .ant-modal-footer .ant-btn-default {
+    @apply !border-gray-300 !text-gray-600 hover:!border-primary hover:!text-primary;
+    background: white !important;
+}
+
+.custom-modal .ant-modal-footer .ant-btn-primary:hover {
+    @apply !bg-tertiaire
+}
+
+.custom-modal .ant-modal-footer .ant-btn-primary:disabled {
+    background: #d1d5db !important;
+    border-color: #d1d5db !important;
+    color: #9ca3af !important;
+    cursor: not-allowed !important;
+}
+
+/* Animation pour les boutons */
+.custom-modal .ant-modal-footer .ant-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Style pour footer complètement personnalisé */
+.custom-modal-footer {
+    @apply px-6 py-4 border-t border-gray-200 bg-gray-50;
+    border-radius: 0 0 8px 8px !important;
+}
+
+.custom-modal-footer .custom-cancel-btn {
+    @apply border-gray-300 text-gray-600 hover:border-primary hover:text-primary h-10 px-6;
+}
+
+.custom-modal-footer .custom-ok-btn {
+    background: #a11523 !important; /* primary color */
+    border: 1px solid #a11523 !important; /* primary color */
+    color: white !important;
+    height: 40px !important;
+    padding: 0 16px !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 4px rgba(161, 21, 35, 0.2);
+    transition: all 0.2s ease-in-out;
+    border-radius: 4px !important;
+}
+
+.custom-modal-footer .custom-ok-btn:hover {
+    background: #8b121e !important; /* primary color - darker */
+    border-color: #8b121e !important; /* primary color - darker */
+    box-shadow: 0 4px 8px rgba(161, 21, 35, 0.3);
+}
+
+.custom-modal-footer .ant-btn:hover {
+    transform: translateY(-1px);
+}
+
+/* Style pour l'alerte des champs obligatoires */
+.custom-modal .ant-alert-warning {
+    background-color: #fffbeb !important;
+    border: none !important;
+    border-radius: 6px !important;
+}
+
+.custom-modal .ant-alert-warning .ant-alert-message {
+    color: #92400e !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .custom-modal .ant-modal-footer {
+        flex-direction: column-reverse !important;
+    }
+
+    .custom-modal .ant-modal-footer .ant-btn {
+        width: 100% !important;
+    }
+}
+/*======== Modal End ========== */
+
+
+/******************** Badge ********************/
+.custom-badge .ant-badge-count {
+ @apply bg-secondary !text-white !font-medium shadow-[0_0_0_5px_#1b9a58];
+}
+
+/******************** Table Header ********************/
+.ant-table .ant-table-thead > tr > th {
+  @apply !bg-indigo-50
+}
+
